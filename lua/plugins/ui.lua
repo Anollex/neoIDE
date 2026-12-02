@@ -15,8 +15,10 @@ return {
         event = 'VeryLazy',
         opts = {
             spec = {
-                { '<leader>x', group = 'exemplu' },
+                { '<leader>f', group = 'Find' },
+                { '<leader>s', group = 'Search' },
             },
         },
     },
 }
+

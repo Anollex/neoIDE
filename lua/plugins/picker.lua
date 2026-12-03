@@ -7,6 +7,6 @@ return {
     },
     keys = {
         { '<leader>ff', function() Snacks.picker.files() end, desc = 'Find files' },
-        { '<leader>sg', function() Snacks.picker.grep() end, desc = 'Grep' },
+        { '<leader>sg', function() Snacks.picker.grep() end,  desc = 'Grep' },
     },
 }

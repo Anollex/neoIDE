@@ -20,6 +20,7 @@ return {
                 { '<leader>c', group = 'Code' },
                 { '<leader>g', group = 'Git' },
                 { '<leader>m', group = 'Make' },
+                { '<leader>a', group = 'AI' },
             },
         },
     },

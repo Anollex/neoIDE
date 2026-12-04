@@ -18,4 +18,4 @@ vim.o.timeoutlen = 250
 vim.o.inccommand = 'split'
 vim.o.breakindent = false
 vim.o.confirm = true
-vim.diagnostic.config({ virtual_lines = true})
+vim.diagnostic.config({ virtual_lines = true })

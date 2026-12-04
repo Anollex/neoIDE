@@ -18,6 +18,8 @@ return {
                 { '<leader>f', group = 'Find' },
                 { '<leader>s', group = 'Search' },
                 { '<leader>c', group = 'Code' },
+                { '<leader>g', group = 'Git' },
+                { '<leader>m', group = 'Make' },
             },
         },
     },

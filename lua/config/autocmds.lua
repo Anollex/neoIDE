@@ -1,4 +1,4 @@
-vim.api.nvim_create_autocmd( 'FileType', {
+vim.api.nvim_create_autocmd('FileType', {
     callback = function(args)
         local servers = require('mason-lspconfig').get_available_servers({ filetype = args.match })
         if #servers == 0 then return end
